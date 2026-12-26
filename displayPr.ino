@@ -6,8 +6,8 @@
 #include <time.h>
 
 // WiFi credentials
-const char* ssid = "EDU Students";
-const char* password = "campus@334422";
+const char* ssid = "YOUR_WIFI_NAME";
+const char* password = "YOUR_WIFI_PASSWORD";
 
 // LCD (RS, E, D4, D5, D6, D7)
 LiquidCrystal lcd(D1, D2, D5, D6, D7, D8);
